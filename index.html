@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pearl Street Boba</title>
   <style>
+    :root {
+      --text-color: #2b1710;
+      --primary-color: #5b8c51;
+      --secondary-color: #a88bc2;
+      --accent-color: #e87573;
+    }
+
     body {
       margin: 0;
       padding: 1.5rem;
@@ -12,7 +19,7 @@
       font-family: Arial, Helvetica, sans-serif;
       font-size: 1rem;
       line-height: 1.5;
-      color: #222;
+      color: var(--text-color);
       background: linear-gradient(to top, #2b1710 0%, #8d5a36 48%, #d8b88f 100%);
     }
 
@@ -36,7 +43,7 @@
     }
 
     .site-header strong {
-      color: #3a2118;
+      color: var(--primary-color);
     }
 
     .site-header nav {
@@ -46,7 +53,7 @@
     }
 
     .site-header a {
-      color: #3a2118;
+      color: var(--text-color);
       font-size: 0.95rem;
       text-decoration: none;
     }
@@ -64,8 +71,8 @@
       align-items: center;
       margin-bottom: 2rem;
       padding: 2rem;
-      background: #e8f3ed;
-      border: 1px solid #c9dfd1;
+      background: #e5f1e2;
+      border: 1px solid #b9d3ad;
       border-radius: 1.5rem;
       box-shadow: 0 0.5rem 1rem rgba(34, 34, 34, 0.12);
     }
@@ -103,7 +110,7 @@
       margin: 0;
       padding: 1rem;
       background: rgba(255, 255, 255, 0.76);
-      border: 1px solid #e2e2e2;
+      border: 1px solid rgba(168, 139, 194, 0.55);
       border-radius: 0.75rem;
       box-shadow: 0 0.25rem 0.6rem rgba(34, 34, 34, 0.08);
     }
@@ -133,7 +140,7 @@
 
     .drink-card .price {
       margin-top: 0.45rem;
-      color: #28734f;
+      color: var(--primary-color);
       font-weight: bold;
     }
 
@@ -141,7 +148,7 @@
       display: inline-block;
       padding: 0.6rem 1rem;
       color: #fff;
-      background: #28734f;
+      background: var(--primary-color);
       text-decoration: none;
       border-radius: 0.5rem;
       box-shadow: 0 0.25rem 0.5rem rgba(34, 34, 34, 0.18);
@@ -149,6 +156,7 @@
     }
 
     .hero a:hover {
+      background: #456c3d;
       transform: translateY(2px);
       box-shadow: 0 0.1rem 0.25rem rgba(34, 34, 34, 0.18);
     }
@@ -168,7 +176,7 @@
       z-index: 2;
       padding: 1rem 1.15rem;
       background: rgba(255, 255, 255, 0.72);
-      border: 1px solid rgba(255, 255, 255, 0.7);
+      border: 1px solid rgba(168, 139, 194, 0.55);
       border-radius: 1rem;
       box-shadow: 0 0.35rem 0.75rem rgba(34, 34, 34, 0.1);
     }
